@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>K30 Medical English Test – 30 câu</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body{font-family:-apple-system,BlinkMacSystemFont,Arial;max-width:900px;margin:auto;padding:16px}
+.q{border-bottom:1px solid #ddd;padding:14px 0}
+label{display:block;padding:6px 0}
+.correct{color:#0a8a0a;font-weight:600}
+.wrong{color:#c00;font-weight:600}
+.exp{display:none;background:#eef6ff;padding:10px;margin-top:8px;border-left:4px solid #0a84ff}
+</style>
+<script>
+function choose(q,sel,ans){
+  document.querySelectorAll('input[name="q'+q+'"]').forEach(r=>r.disabled=true);
+  let selLabel=document.getElementById('l_'+q+'_'+sel);
+  selLabel.classList.add(sel===ans?'correct':'wrong');
+  let corLabel=document.getElementById('l_'+q+'_'+ans);
+  if(corLabel) corLabel.classList.add('correct');
+  document.getElementById('exp_'+q).style.display='block';
+}
+</script>
+</head>
+<body>
+<h2>K30 Medical English Test – 30 câu</h2>
+<div class='q'><b>Câu 1. Doctor: A young woman presents with malar rash, joint pain, and positive ANA test. Likely condition?</b>
+<label id="l_1_A">
+<input type="radio" name="q1" onclick="choose(1,'A','A')">
+A. Systemic lupus erythematosus
+</label>
+<label id="l_1_B">
+<input type="radio" name="q1" onclick="choose(1,'B','A')">
+B. Rheumatoid arthritis
+</label>
+<label id="l_1_C">
+<input type="radio" name="q1" onclick="choose(1,'C','A')">
+C. Dermatitis
+</label>
+<label id="l_1_D">
+<input type="radio" name="q1" onclick="choose(1,'D','A')">
+D. Psoriasis
+</label><div class='exp' id='exp_1'><b>Đáp án đúng:</b> A<br>Ban cánh bướm, đau khớp và ANA dương tính là tam chứng điển hình của lupus ban đỏ hệ thống. </div></div><div class='q'><b>Câu 2. Doctor: What’s the gold standard for diagnosing tuberculosis?</b>
+<label id="l_2_A">
+<input type="radio" name="q2" onclick="choose(2,'A','C')">
+A. Skin prick test
+</label>
+<label id="l_2_B">
+<input type="radio" name="q2" onclick="choose(2,'B','C')">
+B. Blood pressure measurement
+</label>
+<label id="l_2_C">
+<input type="radio" name="q2" onclick="choose(2,'C','C')">
+C. Sputum culture
+</label>
+<label id="l_2_D">
+<input type="radio" name="q2" onclick="choose(2,'D','C')">
+D. Chest auscultation
+</label><div class='exp' id='exp_2'><b>Đáp án đúng:</b> C<br>Nuôi cấy đờm tìm Mycobacterium tuberculosis là tiêu chuẩn vàng chẩn đoán lao. </div></div><div class='q'><b>Câu 3. Doctor: What is the first-line treatment for bacterial meningitis?</b>
+<label id="l_3_A">
+<input type="radio" name="q3" onclick="choose(3,'A','A')">
+A. Intravenous antibiotics
+</label>
+<label id="l_3_B">
+<input type="radio" name="q3" onclick="choose(3,'B','A')">
+B. Antipyretics only
+</label>
+<label id="l_3_C">
+<input type="radio" name="q3" onclick="choose(3,'C','A')">
+C. Corticosteroids
+</label>
+<label id="l_3_D">
+<input type="radio" name="q3" onclick="choose(3,'D','A')">
+D. Oxygen therapy
+</label><div class='exp' id='exp_3'><b>Đáp án đúng:</b> A<br>Viêm màng não vi khuẩn cần dùng kháng sinh đường tĩnh mạch càng sớm càng tốt. </div></div><div class='q'><b>Câu 4. Doctor: Which investigation is best for detecting pulmonary embolism?</b>
+<label id="l_4_A">
+<input type="radio" name="q4" onclick="choose(4,'A','A')">
+A. CT pulmonary angiography
+</label>
+<label id="l_4_B">
+<input type="radio" name="q4" onclick="choose(4,'B','A')">
+B. Chest X-ray
+</label>
+<label id="l_4_C">
+<input type="radio" name="q4" onclick="choose(4,'C','A')">
+C. ECG
+</label>
+<label id="l_4_D">
+<input type="radio" name="q4" onclick="choose(4,'D','A')">
+D. Ultrasound of abdomen
+</label><div class='exp' id='exp_4'><b>Đáp án đúng:</b> A<br>CT mạch phổi là phương pháp chẩn đoán chính xác nhất thuyên tắc phổi. </div></div><div class='q'><b>Câu 5. Doctor: A patient has progressive memory loss, confusion, and difficulty performing tasks. Most probable diagnosis?</b>
+<label id="l_5_A">
+<input type="radio" name="q5" onclick="choose(5,'A','C')">
+A. Schizophrenia
+</label>
+<label id="l_5_B">
+<input type="radio" name="q5" onclick="choose(5,'B','C')">
+B. Stroke
+</label>
+<label id="l_5_C">
+<input type="radio" name="q5" onclick="choose(5,'C','C')">
+C. Alzheimer’s disease
+</label>
+<label id="l_5_D">
+<input type="radio" name="q5" onclick="choose(5,'D','C')">
+D. Depression
+</label><div class='exp' id='exp_5'><b>Đáp án đúng:</b> C<br>Alzheimer gây suy giảm trí nhớ và chức năng nhận thức tiến triển. </div></div><div class='q'><b>Câu 6. Doctor: A patient presents with sudden one-sided weakness and aphasia, best first test?</b>
+<label id="l_6_A">
+<input type="radio" name="q6" onclick="choose(6,'A','A')">
+A. CT scan of the head
+</label>
+<label id="l_6_B">
+<input type="radio" name="q6" onclick="choose(6,'B','A')">
+B. Blood sugar test
+</label>
+<label id="l_6_C">
+<input type="radio" name="q6" onclick="choose(6,'C','A')">
+C. Chest X-ray
+</label>
+<label id="l_6_D">
+<input type="radio" name="q6" onclick="choose(6,'D','A')">
+D. ECG
+</label><div class='exp' id='exp_6'><b>Đáp án đúng:</b> A<br>CT não giúp phân biệt nhồi máu hay xuất huyết não để xử trí kịp thời. </div></div><div class='q'><b>Câu 7. Nurse: Are you allergic to any medication? Patient: ___________</b>
+<label id="l_7_A">
+<input type="radio" name="q7" onclick="choose(7,'A','C')">
+A. Yes, I am allergic to my neighbor’s cat.
+</label>
+<label id="l_7_B">
+<input type="radio" name="q7" onclick="choose(7,'B','C')">
+B. No, I like taking medicine.
+</label>
+<label id="l_7_C">
+<input type="radio" name="q7" onclick="choose(7,'C','C')">
+C. Yes, I get rashes with penicillin.
+</label>
+<label id="l_7_D">
+<input type="radio" name="q7" onclick="choose(7,'D','C')">
+D. I think coffee makes me nervous.
+</label><div class='exp' id='exp_7'><b>Đáp án đúng:</b> C<br>Câu trả lời đúng phải nêu rõ loại thuốc và phản ứng dị ứng. </div></div><div class='q'><b>Câu 8. Nurse: How often do you take your blood pressure medicine? Patient: ___________</b>
+<label id="l_8_A">
+<input type="radio" name="q8" onclick="choose(8,'A','A')">
+A. Twice a day, morning and evening.
+</label>
+<label id="l_8_B">
+<input type="radio" name="q8" onclick="choose(8,'B','A')">
+B. I think my neighbor takes it.
+</label>
+<label id="l_8_C">
+<input type="radio" name="q8" onclick="choose(8,'C','A')">
+C. I don’t remember at all.
+</label>
+<label id="l_8_D">
+<input type="radio" name="q8" onclick="choose(8,'D','A')">
+D. Only when I feel dizzy.
+</label><div class='exp' id='exp_8'><b>Đáp án đúng:</b> A<br>Câu trả lời đúng cần nêu rõ tần suất dùng thuốc. </div></div><div class='q'><b>Câu 9. Nurse: Can you describe your pain? Patient: ___________</b>
+<label id="l_9_A">
+<input type="radio" name="q9" onclick="choose(9,'A','D')">
+A. It feels like my favorite song.
+</label>
+<label id="l_9_B">
+<input type="radio" name="q9" onclick="choose(9,'B','D')">
+B. I don’t like hospital food.
+</label>
+<label id="l_9_C">
+<input type="radio" name="q9" onclick="choose(9,'C','D')">
+C. I think my shoes are too tight.
+</label>
+<label id="l_9_D">
+<input type="radio" name="q9" onclick="choose(9,'D','D')">
+D. It feels sharp and stabbing in my chest.
+</label><div class='exp' id='exp_9'><b>Đáp án đúng:</b> D<br>Mô tả đau cần rõ vị trí và tính chất cơn đau. </div></div><div class='q'><b>Câu 10. Doctor: What is the best initial management for severe hypoglycemia?</b>
+<label id="l_10_A">
+<input type="radio" name="q10" onclick="choose(10,'A','C')">
+A. Provide insulin
+</label>
+<label id="l_10_B">
+<input type="radio" name="q10" onclick="choose(10,'B','C')">
+B. Recommend exercise
+</label>
+<label id="l_10_C">
+<input type="radio" name="q10" onclick="choose(10,'C','C')">
+C. Administer intravenous glucose
+</label>
+<label id="l_10_D">
+<input type="radio" name="q10" onclick="choose(10,'D','C')">
+D. Offer plain water
+</label><div class='exp' id='exp_10'><b>Đáp án đúng:</b> C<br>Hạ đường huyết nặng cần truyền glucose tĩnh mạch ngay. </div></div><div class='q'><b>Câu 11. Doctor: What is the mainstay treatment for type 1 diabetes?</b>
+<label id="l_11_A">
+<input type="radio" name="q11" onclick="choose(11,'A','B')">
+A. Vitamins
+</label>
+<label id="l_11_B">
+<input type="radio" name="q11" onclick="choose(11,'B','B')">
+B. Insulin therapy
+</label>
+<label id="l_11_C">
+<input type="radio" name="q11" onclick="choose(11,'C','B')">
+C. Oral hypoglycemics
+</label>
+<label id="l_11_D">
+<input type="radio" name="q11" onclick="choose(11,'D','B')">
+D. Diet only
+</label><div class='exp' id='exp_11'><b>Đáp án đúng:</b> B<br>ĐTĐ type 1 do thiếu insulin tuyệt đối nên phải điều trị bằng insulin. </div></div><div class='q'><b>Câu 12. Nurse: Have you taken your insulin today? Patient: ___________</b>
+<label id="l_12_A">
+<input type="radio" name="q12" onclick="choose(12,'A','C')">
+A. Sometimes I skip it when I’m busy.
+</label>
+<label id="l_12_B">
+<input type="radio" name="q12" onclick="choose(12,'B','C')">
+B. I don’t like injections.
+</label>
+<label id="l_12_C">
+<input type="radio" name="q12" onclick="choose(12,'C','C')">
+C. No, I forgot this morning.
+</label>
+<label id="l_12_D">
+<input type="radio" name="q12" onclick="choose(12,'D','C')">
+D. Yes, my neighbor reminded me.
+</label><div class='exp' id='exp_12'><b>Đáp án đúng:</b> C<br>Câu trả lời trực tiếp và liên quan đúng câu hỏi. </div></div><div class='q'><b>Câu 13. Doctor: Which vitamin deficiency is classically associated with scurvy?</b>
+<label id="l_13_A">
+<input type="radio" name="q13" onclick="choose(13,'A','B')">
+A. Vitamin K
+</label>
+<label id="l_13_B">
+<input type="radio" name="q13" onclick="choose(13,'B','B')">
+B. Vitamin C
+</label>
+<label id="l_13_C">
+<input type="radio" name="q13" onclick="choose(13,'C','B')">
+C. Vitamin D
+</label>
+<label id="l_13_D">
+<input type="radio" name="q13" onclick="choose(13,'D','B')">
+D. Vitamin A
+</label><div class='exp' id='exp_13'><b>Đáp án đúng:</b> B<br>Thiếu vitamin C gây scorbut với chảy máu lợi và mệt mỏi. </div></div><div class='q'><b>Câu 14. Doctor: A patient reports severe epigastric pain radiating to the back, with elevated serum amylase. Likely diagnosis?</b>
+<label id="l_14_A">
+<input type="radio" name="q14" onclick="choose(14,'A','C')">
+A. Cholecystitis
+</label>
+<label id="l_14_B">
+<input type="radio" name="q14" onclick="choose(14,'B','C')">
+B. Peptic ulcer
+</label>
+<label id="l_14_C">
+<input type="radio" name="q14" onclick="choose(14,'C','C')">
+C. Acute pancreatitis
+</label>
+<label id="l_14_D">
+<input type="radio" name="q14" onclick="choose(14,'D','C')">
+D. Gastritis
+</label><div class='exp' id='exp_14'><b>Đáp án đúng:</b> C<br>Đau lan ra sau lưng và amylase tăng là điển hình của viêm tụy cấp. </div></div><div class='q'><b>Câu 15. Doctor: Which imaging is most useful for detecting a bone fracture?</b>
+<label id="l_15_A">
+<input type="radio" name="q15" onclick="choose(15,'A','C')">
+A. MRI
+</label>
+<label id="l_15_B">
+<input type="radio" name="q15" onclick="choose(15,'B','C')">
+B. PET scan
+</label>
+<label id="l_15_C">
+<input type="radio" name="q15" onclick="choose(15,'C','C')">
+C. X-ray
+</label>
+<label id="l_15_D">
+<input type="radio" name="q15" onclick="choose(15,'D','C')">
+D. Ultrasound
+</label><div class='exp' id='exp_15'><b>Đáp án đúng:</b> C<br>X-quang là phương tiện đầu tay phát hiện gãy xương. </div></div><div class='q'><b>Câu 16. Nurse: Do you smoke or drink alcohol? Patient: ___________</b>
+<label id="l_16_A">
+<input type="radio" name="q16" onclick="choose(16,'A','C')">
+A. No, but I like coffee.
+</label>
+<label id="l_16_B">
+<input type="radio" name="q16" onclick="choose(16,'B','C')">
+B. Sometimes, when it rains.
+</label>
+<label id="l_16_C">
+<input type="radio" name="q16" onclick="choose(16,'C','C')">
+C. Yes, I smoke a pack a day.
+</label>
+<label id="l_16_D">
+<input type="radio" name="q16" onclick="choose(16,'D','C')">
+D. Only when my friends are sad.
+</label><div class='exp' id='exp_16'><b>Đáp án đúng:</b> C<br>Tiền sử xã hội cần câu trả lời rõ ràng về thói quen. </div></div><div class='q'><b>Câu 17. Doctor: A child presents with fever, drooling, and difficulty swallowing. What’s your concern?</b>
+<label id="l_17_A">
+<input type="radio" name="q17" onclick="choose(17,'A','C')">
+A. Tonsillitis
+</label>
+<label id="l_17_B">
+<input type="radio" name="q17" onclick="choose(17,'B','C')">
+B. Sinusitis
+</label>
+<label id="l_17_C">
+<input type="radio" name="q17" onclick="choose(17,'C','C')">
+C. Epiglottitis
+</label>
+<label id="l_17_D">
+<input type="radio" name="q17" onclick="choose(17,'D','C')">
+D. Otitis media
+</label><div class='exp' id='exp_17'><b>Đáp án đúng:</b> C<br>Epiglottitis gây khó thở cấp và là cấp cứu đường thở. </div></div><div class='q'><b>Câu 18. Doctor: Which test is most specific for diagnosing HIV infection?</b>
+<label id="l_18_A">
+<input type="radio" name="q18" onclick="choose(18,'A','B')">
+A. CBC with differential
+</label>
+<label id="l_18_B">
+<input type="radio" name="q18" onclick="choose(18,'B','B')">
+B. Western blot test
+</label>
+<label id="l_18_C">
+<input type="radio" name="q18" onclick="choose(18,'C','B')">
+C. Blood glucose test
+</label>
+<label id="l_18_D">
+<input type="radio" name="q18" onclick="choose(18,'D','B')">
+D. Chest X-ray
+</label><div class='exp' id='exp_18'><b>Đáp án đúng:</b> B<br>Western blot được dùng để khẳng định chẩn đoán HIV. </div></div><div class='q'><b>Câu 19. Doctor: Which investigation is used to evaluate cardiac ejection fraction?</b>
+<label id="l_19_A">
+<input type="radio" name="q19" onclick="choose(19,'A','A')">
+A. Echocardiogram
+</label>
+<label id="l_19_B">
+<input type="radio" name="q19" onclick="choose(19,'B','A')">
+B. Spirometry
+</label>
+<label id="l_19_C">
+<input type="radio" name="q19" onclick="choose(19,'C','A')">
+C. MRI brain
+</label>
+<label id="l_19_D">
+<input type="radio" name="q19" onclick="choose(19,'D','A')">
+D. Chest X-ray
+</label><div class='exp' id='exp_19'><b>Đáp án đúng:</b> A<br>Siêu âm tim đánh giá chức năng co bóp và EF. </div></div><div class='q'><b>Câu 20. Doctor: A child presents with barking cough and inspiratory stridor. What’s the likely diagnosis?</b>
+<label id="l_20_A">
+<input type="radio" name="q20" onclick="choose(20,'A','B')">
+A. Asthma
+</label>
+<label id="l_20_B">
+<input type="radio" name="q20" onclick="choose(20,'B','B')">
+B. Croup
+</label>
+<label id="l_20_C">
+<input type="radio" name="q20" onclick="choose(20,'C','B')">
+C. Pneumonia
+</label>
+<label id="l_20_D">
+<input type="radio" name="q20" onclick="choose(20,'D','B')">
+D. Bronchitis
+</label><div class='exp' id='exp_20'><b>Đáp án đúng:</b> B<br>Croup gây ho ông ổng và stridor hít vào. </div></div><div class='q'><b>Câu 21. Doctor: Which condition is most likely if a patient has tremors, weight loss, and heat intolerance?</b>
+<label id="l_21_A">
+<input type="radio" name="q21" onclick="choose(21,'A','D')">
+A. Diabetes mellitus
+</label>
+<label id="l_21_B">
+<input type="radio" name="q21" onclick="choose(21,'B','D')">
+B. Hypothyroidism
+</label>
+<label id="l_21_C">
+<input type="radio" name="q21" onclick="choose(21,'C','D')">
+C. Addison’s disease
+</label>
+<label id="l_21_D">
+<input type="radio" name="q21" onclick="choose(21,'D','D')">
+D. Hyperthyroidism
+</label><div class='exp' id='exp_21'><b>Đáp án đúng:</b> D<br>Cường giáp gây tăng chuyển hóa với run tay và sụt cân. </div></div><div class='q'><b>Câu 22. Doctor: A newborn presents with yellow skin so likely diagnosis?</b>
+<label id="l_22_A">
+<input type="radio" name="q22" onclick="choose(22,'A','D')">
+A. Malaria
+</label>
+<label id="l_22_B">
+<input type="radio" name="q22" onclick="choose(22,'B','D')">
+B. Anemia
+</label>
+<label id="l_22_C">
+<input type="radio" name="q22" onclick="choose(22,'C','D')">
+C. Sepsis
+</label>
+<label id="l_22_D">
+<input type="radio" name="q22" onclick="choose(22,'D','D')">
+D. Neonatal jaundice
+</label><div class='exp' id='exp_22'><b>Đáp án đúng:</b> D<br>Vàng da sơ sinh do tăng bilirubin thường gặp sau sinh. </div></div><div class='q'><b>Câu 23. Doctor: Which electrolyte imbalance is most common in chronic kidney disease?</b>
+<label id="l_23_A">
+<input type="radio" name="q23" onclick="choose(23,'A','B')">
+A. Hypoglycemia
+</label>
+<label id="l_23_B">
+<input type="radio" name="q23" onclick="choose(23,'B','B')">
+B. Hyperkalemia
+</label>
+<label id="l_23_C">
+<input type="radio" name="q23" onclick="choose(23,'C','B')">
+C. Hypernatremia
+</label>
+<label id="l_23_D">
+<input type="radio" name="q23" onclick="choose(23,'D','B')">
+D. Hypocalcemia
+</label><div class='exp' id='exp_23'><b>Đáp án đúng:</b> B<br>Suy thận làm giảm thải kali dẫn đến tăng kali máu. </div></div><div class='q'><b>Câu 24. Nurse: Do you have any family history of heart disease? Patient: ___________</b>
+<label id="l_24_A">
+<input type="radio" name="q24" onclick="choose(24,'A','D')">
+A. I think my neighbor is sick.
+</label>
+<label id="l_24_B">
+<input type="radio" name="q24" onclick="choose(24,'B','D')">
+B. My uncle lives in New York.
+</label>
+<label id="l_24_C">
+<input type="radio" name="q24" onclick="choose(24,'C','D')">
+C. No, I only eat vegetables.
+</label>
+<label id="l_24_D">
+<input type="radio" name="q24" onclick="choose(24,'D','D')">
+D. Yes, my father had a heart attack.
+</label><div class='exp' id='exp_24'><b>Đáp án đúng:</b> D<br>Family history cần nêu rõ người thân và bệnh lý. </div></div><div class='q'><b>Câu 25. Doctor: What is the most important step in managing diabetic ketoacidosis?</b>
+<label id="l_25_A">
+<input type="radio" name="q25" onclick="choose(25,'A','A')">
+A. Start intravenous fluids
+</label>
+<label id="l_25_B">
+<input type="radio" name="q25" onclick="choose(25,'B','A')">
+B. Recommend bed rest only
+</label>
+<label id="l_25_C">
+<input type="radio" name="q25" onclick="choose(25,'C','A')">
+C. Give antibiotics immediately
+</label>
+<label id="l_25_D">
+<input type="radio" name="q25" onclick="choose(25,'D','A')">
+D. Provide vitamin supplements
+</label><div class='exp' id='exp_25'><b>Đáp án đúng:</b> A<br>Truyền dịch là bước đầu tiên và quan trọng nhất trong DKA. </div></div><div class='q'><b>Câu 26. Nurse: How would you like your wound dressing today? Patient: ___________</b>
+<label id="l_26_A">
+<input type="radio" name="q26" onclick="choose(26,'A','C')">
+A. Maybe next week.
+</label>
+<label id="l_26_B">
+<input type="radio" name="q26" onclick="choose(26,'B','C')">
+B. I want my dinner first.
+</label>
+<label id="l_26_C">
+<input type="radio" name="q26" onclick="choose(26,'C','C')">
+C. Please change it carefully, it’s painful.
+</label>
+<label id="l_26_D">
+<input type="radio" name="q26" onclick="choose(26,'D','C')">
+D. My brother can do it.
+</label><div class='exp' id='exp_26'><b>Đáp án đúng:</b> C<br>Câu trả lời thể hiện nhu cầu và triệu chứng liên quan chăm sóc vết thương. </div></div><div class='q'><b>Câu 27. Doctor: A patient presents with slurred speech, facial droop, and arm weakness. What’s the likely diagnosis?</b>
+<label id="l_27_A">
+<input type="radio" name="q27" onclick="choose(27,'A','D')">
+A. Migraine
+</label>
+<label id="l_27_B">
+<input type="radio" name="q27" onclick="choose(27,'B','D')">
+B. Seizure
+</label>
+<label id="l_27_C">
+<input type="radio" name="q27" onclick="choose(27,'C','D')">
+C. Bell’s palsy
+</label>
+<label id="l_27_D">
+<input type="radio" name="q27" onclick="choose(27,'D','D')">
+D. Stroke
+</label><div class='exp' id='exp_27'><b>Đáp án đúng:</b> D<br>Đây là tam chứng điển hình của đột quỵ. </div></div><div class='q'><b>Câu 28. Doctor: Which clinical sign is most specific for peritonitis?</b>
+<label id="l_28_A">
+<input type="radio" name="q28" onclick="choose(28,'A','C')">
+A. Abdominal bloating
+</label>
+<label id="l_28_B">
+<input type="radio" name="q28" onclick="choose(28,'B','C')">
+B. Fever
+</label>
+<label id="l_28_C">
+<input type="radio" name="q28" onclick="choose(28,'C','C')">
+C. Rebound tenderness
+</label>
+<label id="l_28_D">
+<input type="radio" name="q28" onclick="choose(28,'D','C')">
+D. Nausea
+</label><div class='exp' id='exp_28'><b>Đáp án đúng:</b> C<br>Đau dội là dấu hiệu kích thích phúc mạc đặc trưng. </div></div><div class='q'><b>Câu 29. Nurse: What brings you to the emergency room today? Patient: I had sudden chest pain while climbing stairs. Nurse: ___________</b>
+<label id="l_29_A">
+<input type="radio" name="q29" onclick="choose(29,'A','C')">
+A. Let’s just wait a few hours and see.
+</label>
+<label id="l_29_B">
+<input type="radio" name="q29" onclick="choose(29,'B','C')">
+B. I’ll call your family to come get you.
+</label>
+<label id="l_29_C">
+<input type="radio" name="q29" onclick="choose(29,'C','C')">
+C. We need to perform an ECG immediately.
+</label>
+<label id="l_29_D">
+<input type="radio" name="q29" onclick="choose(29,'D','C')">
+D. You should try to relax at home.
+</label><div class='exp' id='exp_29'><b>Đáp án đúng:</b> C<br>Đau ngực gắng sức nghi ngờ tim mạch cần làm ECG ngay. </div></div><div class='q'><b>Câu 30. Doctor: What is the definitive treatment for appendicitis?</b>
+<label id="l_30_A">
+<input type="radio" name="q30" onclick="choose(30,'A','D')">
+A. Bed rest and fluids
+</label>
+<label id="l_30_B">
+<input type="radio" name="q30" onclick="choose(30,'B','D')">
+B. Painkillers only
+</label>
+<label id="l_30_C">
+<input type="radio" name="q30" onclick="choose(30,'C','D')">
+C. Oral antibiotics
+</label>
+<label id="l_30_D">
+<input type="radio" name="q30" onclick="choose(30,'D','D')">
+D. Surgical removal of the appendix
+</label><div class='exp' id='exp_30'><b>Đáp án đúng:</b> D<br>Phẫu thuật cắt ruột thừa là điều trị dứt điểm viêm ruột thừa. </div></div></body></html>
